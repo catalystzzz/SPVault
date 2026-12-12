@@ -996,7 +996,7 @@ body[data-slug="personaggi"] .section-ul {
 }
 
 /* ========================================================
-   ICONE SOCIAL (DISCORD, YOUTUBE, TWITCH) SOTTO IL TITOLO
+   ICONE SOCIAL (INSTAGRAM, YOUTUBE, TWITCH) SOTTO IL TITOLO
    ======================================================== */
 /* ========================================================
    STRUTTURA SIDEBAR SINISTRA DESKTOP (>= 801px)
@@ -1017,7 +1017,7 @@ body[data-slug="personaggi"] .section-ul {
     display: none !important;
   }
 
-  /* 4 Icone perfettamente allineate: Discord, YouTube, Twitch, DarkMode */
+  /* 4 Icone perfettamente allineate: Instagram, YouTube, Twitch, DarkMode */
   .sp-social-links {
     order: 2 !important;
     display: flex !important;
@@ -1356,10 +1356,10 @@ body[data-slug="personaggi"] .section-ul {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
 }
 
-.sp-social-btn.discord:hover {
-  color: #5865F2 !important;
-  border-color: #5865F2 !important;
-  background: rgba(88, 101, 242, 0.15) !important;
+.sp-social-btn.instagram:hover {
+  color: #E4405F !important;
+  border-color: #E4405F !important;
+  background: rgba(228, 64, 95, 0.15) !important;
 }
 
 .sp-social-btn.youtube:hover {
