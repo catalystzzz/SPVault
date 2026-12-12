@@ -9,9 +9,9 @@ Elenco dei contenuti modificati o aggiunti di recente nel database:
 <li class="section-li">
   <div class="section">
     <div class="desc">
-      <h3><a href="/personaggi/cinderella/cinderella-demo" class="internal">Cinderella DEMO</a></h3>
+      <h3><a href="/personaggi/cinderella/cinderella-trailer-a-fairy-tale-buried-beneath-the-ashes" class="internal">Cinderella Trailer A Fairy Tale Buried Beneath the Ashes</a></h3>
     </div>
-    <ul class="tags"><li><a class="internal tag-link" href="/tags/cinderella">cinderella</a></li><li><a class="internal tag-link" href="/tags/trailer">trailer</a></li></ul>
+    <ul class="tags"><li><a class="internal tag-link" href="/tags/fables">fables</a></li><li><a class="internal tag-link" href="/tags/cinderella">cinderella</a></li><li><a class="internal tag-link" href="/tags/ashley">ashley</a></li><li><a class="internal tag-link" href="/tags/trailer">trailer</a></li><li><a class="internal tag-link" href="/tags/detective">detective</a></li></ul>
     <div class="recent-date">
       <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
       <span>12/12/2026</span>
@@ -33,9 +33,9 @@ Elenco dei contenuti modificati o aggiunti di recente nel database:
 <li class="section-li">
   <div class="section">
     <div class="desc">
-      <h3><a href="/personaggi/cinderella/cinderella-trailer-a-fairy-tale-buried-beneath-the-ashes" class="internal">Cinderella Trailer A Fairy Tale Buried Beneath the Ashes</a></h3>
+      <h3><a href="/personaggi/cinderella/cinderella-demo" class="internal">Cinderella DEMO</a></h3>
     </div>
-    <ul class="tags"><li><a class="internal tag-link" href="/tags/fables">fables</a></li><li><a class="internal tag-link" href="/tags/cinderella">cinderella</a></li><li><a class="internal tag-link" href="/tags/ashley">ashley</a></li><li><a class="internal tag-link" href="/tags/trailer">trailer</a></li><li><a class="internal tag-link" href="/tags/detective">detective</a></li></ul>
+    <ul class="tags"><li><a class="internal tag-link" href="/tags/cinderella">cinderella</a></li><li><a class="internal tag-link" href="/tags/trailer">trailer</a></li></ul>
     <div class="recent-date">
       <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
       <span>12/12/2026</span>
@@ -74,7 +74,7 @@ Elenco dei contenuti modificati o aggiunti di recente nel database:
     <ul class="tags"><li><a class="internal tag-link" href="/tags/gameguides">gameguides</a></li></ul>
     <div class="recent-date">
       <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-      <span>11/12/2026</span>
+      <span>12/12/2026</span>
     </div>
   </div>
 </li>
